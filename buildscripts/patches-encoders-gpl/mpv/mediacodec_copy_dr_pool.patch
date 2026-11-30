@@ -11,7 +11,7 @@ index a1834e240..d9548f4d9 100644
 +// upload without an extra staging copy.
 +static struct mp_image *hwdec_swpool_alloc(void *pctx, int fmt, int w, int h)
 +{
-+    struct vd_ffmpeg_ctx *ctx = pctx;
++    vd_ffmpeg_ctx *ctx = pctx;
 +    if (!ctx->vo)
 +        return NULL;
 +
